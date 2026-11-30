@@ -4,7 +4,7 @@ import { Navigate, useNavigate } from "react-router-dom";
 
 import modeloCertificado from "../../assets/certificado.png";
 
-import { modulos } from "../../components/Curso/ListaVideos/ListaVideos";
+import { cursoDiversidade } from "../../components/Curso/ListaVideos/ListaVideos";
 
 import { StyledCertificado } from "./styled";
 
@@ -27,7 +27,7 @@ function carregarProgresso(nome) {
 function cursoFoiConcluido(nome) {
   const concluidas = carregarProgresso(nome);
 
-  return modulos.every((modulo, m) =>
+  return cursoDiversidade.every((modulo, m) =>
     modulo.aulas.every((_, a) => concluidas.includes(`${m}-${a}`))
   );
 }

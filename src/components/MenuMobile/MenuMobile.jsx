@@ -40,7 +40,7 @@ export default function MenuMobile({ mobile, setMobile }) {
           CONTATO
         </HashLink>
 
-        <Link to="/curso" onClick={fecharMenu}>
+        <Link to="/selecaocursos" onClick={fecharMenu}>
           ÁREA DO ALUNO
         </Link>
 

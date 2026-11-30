@@ -10,6 +10,8 @@ export const StyledCurso = styled.div`
   justify-content: center;
   position: relative;
 
+
+
  
 
 
@@ -134,6 +136,7 @@ export const ModuleHeader = styled.div`
   align-items: center;
   justify-content: space-between;
   
+   
 
   
 `;

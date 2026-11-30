@@ -83,7 +83,7 @@ export default function Header() {
           </li>
 
           <li>
-            <Link to="/cursocompleto">
+            <Link to="/login">
               CURSOS
             </Link>
           </li>
@@ -101,7 +101,7 @@ export default function Header() {
           </li>
 
           <li>
-            <Link to="/curso">
+            <Link to="/selecaocursos">
               ÁREA DO ALUNO
             </Link>
           </li>

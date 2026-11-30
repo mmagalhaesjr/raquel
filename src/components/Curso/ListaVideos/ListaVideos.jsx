@@ -1,5 +1,5 @@
 
-export const modulos = [
+export const cursoDiversidade = [
   {
     nome: "Módulo 1",
     aulas: [
@@ -30,3 +30,16 @@ export const modulos = [
     ]
   }
 ];
+
+
+export const cursoSaudeMental = [
+  {
+    nome: "Módulo 1",
+    aulas: [
+      { titulo: "Saúde mental e o mundo do trabalho - AULA 1: Clima organizacional", video: "https://www.youtube.com/embed/fLjofXFiRag?si=bfcgdKdBCG-xi92k" },
+      { titulo: "Saúde mental e o mundo do trabalho - AULA 2 - Cultura de Paz: Relacionamentos interpessoais", video: "https://www.youtube.com/embed/-hzSNPKGEyc?si=z38W_fgrQesceK02" },
+       { titulo: "Saúde mental e o mundo do trabalho - AULA 3 - Autocuidado e saúde mental", video: "https://www.youtube.com/embed/sXBsHK9fgI8?si=dAs-1B8lRbsneR-9" },
+   
+    ]
+  },
+]
