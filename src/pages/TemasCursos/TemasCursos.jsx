@@ -1,12 +1,12 @@
-import { StyledCursoCompleto, StyledMeio } from "./styled";
+import { StyledTemasCursos, StyledMeio } from "./styled";
 import { useEffect } from "react";
 import Header from '../../components/Header/Header';
 
 import img from '../../assets/img2.jpeg'
-import { ListaCursos } from "../../components/ListaCursos/ListaCursos";
+import { ListaTemaCursos } from "../../components/ListaTemaCursos/ListaTemaCursos";
 import { Link } from "react-router-dom";
 
-export default function CursoCompleto() {
+export default function TemasCursos() {
 
     useEffect(() => {
         window.scrollTo({
@@ -20,7 +20,7 @@ export default function CursoCompleto() {
         <>
             <Header />
 
-            <StyledCursoCompleto>
+            <StyledTemasCursos>
 
                 <img id="imgInicial" src={img} alt="Imagem" />
 
@@ -40,7 +40,7 @@ export default function CursoCompleto() {
                     </h2>
 
                     <StyledMeio>
-                        {ListaCursos.map((item, index) => (
+                        {ListaTemaCursos.map((item, index) => (
                             <div
                                 className={`card ${index % 2 !== 0 ? "invertido" : ""}`}
                                 key={index}
@@ -76,7 +76,7 @@ export default function CursoCompleto() {
 
                 </div>
 
-            </StyledCursoCompleto>
+            </StyledTemasCursos>
         </>
     )
 }

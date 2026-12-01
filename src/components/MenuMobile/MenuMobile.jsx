@@ -28,7 +28,7 @@ export default function MenuMobile({ mobile, setMobile }) {
           DEPOIMENTOS
         </HashLink>
 
-        <Link to="/cursocompleto" onClick={fecharMenu}>
+        <Link to="/temaCursos" onClick={fecharMenu}>
           CURSOS
         </Link>
 
@@ -40,7 +40,7 @@ export default function MenuMobile({ mobile, setMobile }) {
           CONTATO
         </HashLink>
 
-        <Link to="/selecaocursos" onClick={fecharMenu}>
+        <Link to="/login" onClick={fecharMenu}>
           ÁREA DO ALUNO
         </Link>
 

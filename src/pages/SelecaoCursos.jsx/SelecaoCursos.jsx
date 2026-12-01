@@ -8,16 +8,23 @@ import {
   Button,
 } from "./styled";
 
+import { PiKeyReturnLight } from "react-icons/pi";
+
 export default function SelecaoCursos() {
   const navigate = useNavigate();
 
   function escolherCurso(curso) {
     sessionStorage.setItem("cursoSelecionado", curso);
-    navigate("/cursos");
+    navigate("/areadoaluno");
   }
 
   return (
     <StyledCurso>
+        <PiKeyReturnLight
+        id="icone"
+        onClick={() => navigate("/")}
+      />
+
       <Card>
         <Title>Escolha seu curso</Title>
 

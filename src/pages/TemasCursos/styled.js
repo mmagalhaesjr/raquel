@@ -1,6 +1,6 @@
 import styled from "styled-components";
 
-export const StyledCursoCompleto = styled.div`
+export const StyledTemasCursos = styled.div`
   width: 100%;
   min-height: 100vh;
   padding-top: 100px;

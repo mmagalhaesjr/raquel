@@ -6,7 +6,7 @@ import img28 from '../../assets/galeriaFotos/28.jpeg'
 import img41 from '../../assets/galeriaFotos/41.jpeg'
 import img21 from '../../assets/galeriaFotos/21.jpeg'
 
-export const ListaCursos = [
+export const ListaTemaCursos = [
     {titulo:" Vieses Inconscientes – Como Nascem os Preconceitos", texto:"Compreensão dos mecanismos que influenciam nossas percepções, decisões e comportamentos, muitas vezes de forma automática e sem que percebamos.", img:img9},
 
     {titulo:"Questões de Gênero – Homens e Mulheres no Ambiente de Trabalho", texto:"Reflexão sobre igualdade de oportunidades, respeito às diferenças e valorização da diversidade de gênero nas organizações.", img:img17},
